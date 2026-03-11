@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Friendly</title>
+    <link rel="stylesheet" href="ASSETS/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: beige;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar {
+            background-color: #e3f2fd !important;
+        }
+        .container {
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .caraousel {
+            width: 100%;
+        }
+        .caraousel-item img {
+            height: 400px;
+            width:100%;
+            object-fit: cover;
+        }
+        .card {
+            margin-bottom: 15px;
+        }
+        .hero {
+            background-color: #007bff;
+            color: black;
+            text-align: center;
+            padding: 60px 20px;
+            margin-bottom:30 px;
+        }
+        .hero h1{
+            font: size 48px;
+            margin-bottom:20 px;
+        }
+        .hero .btn {
+            font: size 18px;
+            padding: 10px 30px;
+        }
+        footer {
+            background-color: #333;
+            color:#ffffff 
+            text-align: center;
+            padding: 15px;
+            margin-top:30 px;
+            width: 100%;
+        }
+  
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Travel</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Islands</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Country</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#">Feedback</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+ 
+    <div class="hero">
+        <div class="container">
+            <h1>selamat datang di Travel Friendly</h1>
+            <a href="#" class="btn btn-light btn-lg">Mulai Lihat</a>
+        </div>
+    </div>
+  
+    <div class="container">
+        <h1 class="text-center">Travel Friendly</h1>
+        <p class="text-center">jurnal digital bagi para penjelajah yang ingin mengabadikan setiap momen di setiap sudut dunia.</p>
+    </div>
+
+    
+    <div class="container-fluid px-0">
+        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="ASSETS/bali 1.jpg" class="d-block w-100" alt="Bali">
+                </div>
+                <div class="carousel-item">
+                    <img src="ASSETS/karimun jawa.jpg" class="d-block w-100" alt="Karimun Jawa">
+                </div>
+                <div class="carousel-item">
+                    <img src="ASSETS/labuan bajo.jpg" class="d-block w-100" alt="Labuan Bajo">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="ASSETS/1.jpg" class="card-img-top" alt="Brussels">
+                    <div class="card-body">
+                        <h5 class="card-title">Brussels</h5>
+                        <p class="card-text">ibu kota Belgia dan pusat administrasi utama Uni Eropa (EU) serta NATO, sering dijuluki sebagai "Ibu Kota Eropa". Terkenal dengan arsitektur bersejarah, terutama Grand Place yang masuk situs UNESCO, kota ini menawarkan perpaduan budaya kosmopolitan, lebih dari 80 museum, dan kelezatan kuliner seperti cokelat, wafel, dan kentang goreng.</p>
+                        <a href="#" class="btn btn-primary">Lihat</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="ASSETS/2.jpg" class="card-img-top" alt="Paris">
+                    <div class="card-body">
+                        <h5 class="card-title">Paris</h5>
+                        <p class="card-text"> ibu kota sekaligus kota terbesar di Prancis yang dikenal sebagai "Kota Cahaya" (City of Light) dan pusat mode dunia. Terletak di sepanjang Sungai Seine, kota ini memadukan sejarah panjang, arsitektur megah seperti Menara Eiffel dan Museum Louvre, serta kebudayaan, seni, dan kuliner yang ikonik.</p>
+                        <a href="#" class="btn btn-primary">Lihat</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="ASSETS/3.jpg" class="card-img-top" alt="Glasglow">
+                    <div class="card-body">
+                        <h5 class="card-title">Glasglow</h5>
+                        <p class="card-text">kota terbesar di Skotlandia yang terletak di sepanjang Sungai Clyde di bagian barat tengah. Dikenal sebagai pusat industri, budaya, seni, dan pendidikan, kota ini sering disebut sebagai ibu kota budaya Skotlandia.</p>
+                        <a href="#" class="btn btn-primary">Lihat</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="nama@email.com">
+        </div>
+        <div class="mb-3">
+            <label for="pesan" class="form-label">Pesan</label>
+            <textarea class="form-control" id="pesan" rows="3" placeholder="Tulis pesan anda..."></textarea>
+        </div>
+        <button class="btn btn-primary">Kirim</button>
+    </div>
+
+    
+    <footer>
+        <p>&copy; 2026 Travel Friendly</p>
+    </footer>
+
+    <script src="ASSETS/js/bootstrap.min.js"></script>
+</body>
+</html>
